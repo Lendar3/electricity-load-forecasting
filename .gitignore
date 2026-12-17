@@ -1,0 +1,9 @@
+.venv/
+.idea/
+.planning/
+__pycache__/
+data/
+results/
+.DS_Store
+output/
+tmp/

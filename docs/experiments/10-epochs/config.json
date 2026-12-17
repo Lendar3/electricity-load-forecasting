@@ -1,0 +1,48 @@
+{
+  "compare": true,
+  "model": null,
+  "windows": [
+    12,
+    96
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 10,
+  "batch_size": 128,
+  "hidden": 32,
+  "lr": 0.001,
+  "train_stride": 8,
+  "validation_stride": 7,
+  "threads": 1,
+  "device": "cpu",
+  "models": [
+    "rnn",
+    "lstm",
+    "gru"
+  ],
+  "client_count": 370,
+  "timestamps": 140256,
+  "torch": "2.15.0",
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "splits": {
+    "train": {
+      "count": 98083,
+      "first": "2011-01-02T00:15",
+      "last": "2013-10-19T16:45"
+    },
+    "validation": {
+      "count": 21038,
+      "first": "2013-10-19T17:00",
+      "last": "2014-05-26T20:15"
+    },
+    "test": {
+      "count": 21039,
+      "first": "2014-05-26T20:30",
+      "last": "2015-01-01T00:00"
+    }
+  },
+  "validation_targets_scored": 3006
+}
